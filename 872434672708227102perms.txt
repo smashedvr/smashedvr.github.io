@@ -1493,7 +1493,7 @@ silverpuppy_,4
 sinisterfoxy,4
 skilledprincess,4
 slayerbring,4
-slayerofmen,16388
+slayerofmen,68719493127
 sleeepygirl,4
 slushii33,4
 smrlol,4
@@ -1857,4 +1857,4 @@ zlone,4
 ｚｅｌｌｉｘ,324
 ﾘひ尺ﾉ んの刀ﾑズの,4
 SIGNATURE:
-k73QGjZtz1LG0Kekk0umHYJ0qmB02VHu6FbFv0Cu9g/a9QnknLx4UOiKP3syXb92u4cYrEKuPIAXqPUQQzINiQBj4V7ol8zpCT+NsKqofv1jFThxGFVH5oD5t8wYvTxAOKEc3NFRf3PuYBeOB09aoh+eZboZ/qjamuakiFk4Rexqd6/WLbFLXo1woeNGBrQ3t142ISjgliMCMGd1thc+Rf9Kc9OFO102ph99gXpk40T3jVrscp7eSE18lr8JHe1A
+KrC64B39kGcvHWau6DuGjNQPmbLghRBYf8oEy7Hkaqk/P8gOjWB15U0/WBT7TgFYzMGp3eBHQmlXEGnc1W3/0k9IhywT6G56UJFFVdCSt3Wg6OFDLsd9LwBzWdnlo2piZGSh56QGIEuCOdhFyc9M86/O3XHb7nLt/eALLCc8xCER7jJUBvzEvTDu64CVf9w2kRwcKLGMhR42GTKQTd/4Qe9h2wbXXJGEB8pcqvYXKKGI0yNFdBqps9dYxA7mWvph
