@@ -133,7 +133,7 @@ Beeᵀᴹ,1028
 BegForMercy,4
 Bena༚°,4
 Benjabot,4
-Bestelmeyer,393223
+Bestelmeyer,397319
 Besty,4
 Bhavinn,4103
 Bibble~,4
@@ -254,7 +254,7 @@ D0rkfi3h,4
 DAKOTA PUPPY,4
 DJ 5LIM,1028
 DJ DiFlux,1028
-DJ GLITCH,1031
+DJ GLITCH,8389639
 DJ ShynSync,1028
 DLowe,4
 DR.DeathKitty,4
@@ -830,7 +830,7 @@ PCFLO,4
 PIKYES,4
 PJStan,2233385484807
 PKMonarch,4
-POTATº,4103
+POTATº,8388615
 PaddyKret,4
 PandaJuice,4
 PandaRiley,4
@@ -992,7 +992,7 @@ ShiftyVices,4
 ShionBlanc,68
 Shiren,4
 Shiro 1337,4
-Shivamoon,5
+Shivamoon,8197
 ShizuIsClown,4
 ShiԾ,4
 ShockGreenKing,5
@@ -1191,7 +1191,7 @@ Vati,4
 Velven,4
 VengeanceOfHell,4
 Vergangenhe1t,4
-VernontheVermon,4103
+VernontheVermon,8388615
 Victoria ღ,4
 ViggieVR,7
 Vilo Insane,4
@@ -1855,4 +1855,4 @@ zlone,4
 ｚｅｌｌｉｘ,324
 ﾘひ尺ﾉ んの刀ﾑズの,4
 SIGNATURE:
-DvWMQJeRmICZoaK5jQYoj8BcGivzcWQSL3uy/u8WsnKIaTbTJK6FmLY57GY9CFqsnRXbXTNTSMHbH73R5ERex72N/nwWUDT/JT+es84mpAr60TkcOrF9pqIAoM1/EPl+qQQHf0hI+dwjGOPfXU8RomOE7fnrax/X1o7C8O6qSbjlH3qZDWuoLv2yNpr4rS3nRVCFcUKWoHKXOE8qGxqCtpOylmZ0gcZoA6SWXJYnblYaoRa5GBLCJf3DvPPVt+7W
+XzDwwB+er68MPB3muwjpP+vl2nYuLIx2LMlCCqwXywVt5i18wVIY7XebWQ97BGm9MpMqW8G/HzQPMJP1kbRaNXRbLd+Fnn1tT26env06lG91eEB1+wGvj9xpKYY3dC8SlRJr7sTURqqQEG9UxuzinDXGCg/ErKkHgvpfJWLPcThRgrxd5dIy8eBEBSY2+sL7uZCnJUGYJELue2qq7ptvwll4mGHJa/bMORUxncoT2h6lGJP2eC/tdLOdjkqmFF2n
