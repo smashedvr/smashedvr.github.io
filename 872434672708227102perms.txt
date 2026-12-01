@@ -64,7 +64,7 @@ Aiyumii,4
 Aki Akarui,4
 AkioAkene,4
 Akumano,4
-Aleksis,1029
+Aleksis,9221
 Alex Rivercat,4
 AliceRaver,4
 AllForNothin,4
@@ -192,7 +192,7 @@ Cachibo,4
 CactusBear,4
 Calaamity,4
 Calico_Cass,4
-Calîgo,5
+Calîgo,8197
 Cammycarr,4
 Cantina_Cat,2749855188487
 Cashination,4
@@ -242,7 +242,7 @@ CthulhuIsMyLord,4
 CtrlAltPrtScn,4
 Cybïl,4
 Cyerboras,12
-Cylindristic,4103
+Cylindristic,8388615
 Cʜᴀʀᴍʏ,4
 C̴a̴t̴o̴,4
 Cԋυɱι,4
@@ -784,7 +784,7 @@ Niceducky,4
 NickTricc,4
 NickW_,4
 NicoleXLegacy,4
-NightStrike-,7
+NightStrike-,4103
 Nightfr0st,4
 NightmareCutie,2267742732295
 Nighty Senpai,4
@@ -983,7 +983,7 @@ SerenitySkeyes,4
 Serjío,4
 Setsy,4
 Sh1fty,4
-ShadowWolves,7
+ShadowWolves,536870919
 ShashTash,4
 Shazik,2748781167111
 ShesAverage,4
@@ -1127,7 +1127,7 @@ ThePear_,4
 TheRealLeo,4
 TheSebb,4
 TheSnowFox,4
-TheWebbMD,4103
+TheWebbMD,8388615
 The_Gull,4
 The_WolfAfton1,4
 Thrift,8388615
@@ -1159,7 +1159,7 @@ TrueDivineGod,4
 TrulyBroken,4
 TsipaTsu,4
 Tsubaki Puff,4
-Tussa,8197
+Tussa,4194309
 Twitch2099,4
 TyphoonWes,2748781184519
 Tyto_,4
@@ -1855,4 +1855,4 @@ zlone,4
 ｚｅｌｌｉｘ,324
 ﾘひ尺ﾉ んの刀ﾑズの,4
 SIGNATURE:
-grXHz7mFWTVZ8EnYX+3g6LkhSRsxpmpsSDKl1Ya25m4e0jkjF67Qri12y8Z4q92nv76I0xNVnZyICxq7hVS+r4o+mxRkPM86JBZwG6rylyJvvMXQGeyb4oMcJZWCS6oToDD7dIF7y35TCLdy6YdwOWbo13uFxG21T5tEduh1hlmmA8J7NyrlSxSKCCmf3JlnLQliSpIQNhWryiSKIl4bR1pzA7l5ZdKY3ssmyiumVN/pi87OUitjlPqkZjZyLG+v
+EPNawkrUHho3zR0KZjgnAZscxEHej5kdN7NT4tbZY9my/pU3LfIhzxWwh1n9ztHLVN0aw4ylSk6X/g5fto+dG49zL8Im8fxP1xN2QAXm6SsfjckVplq4U5Sdq2+GTZaUtqXT20dFnVxvgCAE6QeyzvqnNOBfXDKVqRYZw1UL5ivNy3XW4mBf7MyZLXqi+Odjg8mLRzStpGyCPugSWoEJiOsYzIDFZ/3WZQ5D/uGR2eub20cUGJnyPLfiB/BNdtoT
