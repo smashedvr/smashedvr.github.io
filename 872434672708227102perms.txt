@@ -284,7 +284,7 @@ Deiity,4
 Deja96,4
 Depresso Spreso,4
 DerNanashi,4
-DestroyerMon,8388615
+DestroyerMon,7
 Deveraeღ․,4
 DevilPixie,4
 Devil_Dog_NL,4
@@ -1855,4 +1855,4 @@ zlone,4
 ｚｅｌｌｉｘ,324
 ﾘひ尺ﾉ んの刀ﾑズの,4
 SIGNATURE:
-EPNawkrUHho3zR0KZjgnAZscxEHej5kdN7NT4tbZY9my/pU3LfIhzxWwh1n9ztHLVN0aw4ylSk6X/g5fto+dG49zL8Im8fxP1xN2QAXm6SsfjckVplq4U5Sdq2+GTZaUtqXT20dFnVxvgCAE6QeyzvqnNOBfXDKVqRYZw1UL5ivNy3XW4mBf7MyZLXqi+Odjg8mLRzStpGyCPugSWoEJiOsYzIDFZ/3WZQ5D/uGR2eub20cUGJnyPLfiB/BNdtoT
+QvxE3HJO3W0dLW35uxHU3u+vnTqm/Odm9gTyjwYmfAXSinEeav9JvDyeUfmzWW3RvxRZ2aORbqvFdw7nMm2w4iPURyy6eHTVvTT/unPYh5z0+kqCxBjAxBh4PnaYObL2gzpDp6QZpYYOFqnILcEPM/etXv2oiuNcFLHRKqT5ScYZ/DdFm+bPjApLefJZNx+ByWfauZkpe7QT5QN5vjg188NwktaGgA1tn44PWtImLoix+DJYWItmLbafTP8FSo24
