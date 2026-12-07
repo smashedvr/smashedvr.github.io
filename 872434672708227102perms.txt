@@ -969,7 +969,7 @@ SassySawC,4
 Sativatrax,4
 SaturatedSalt,4
 Saucey-,4
-SavageBeauty,8197
+SavageBeauty,5
 Sayphonic,4
 Scarizard,4
 Scarlet Waifu,4
@@ -1855,4 +1855,4 @@ zlone,4
 ｚｅｌｌｉｘ,324
 ﾘひ尺ﾉ んの刀ﾑズの,4
 SIGNATURE:
-km2P3aGfnp52tyE4ic4ilh78F5mo5EZZ2+PUQhx46kmkJ1iamckc9dgSlXsIiTfUbGkwETgTrAhA8rqpsbF4QkTzRIDSTFJ+p2VKuG86qVdObeWX6e3hsqAEEmkgRw8JwKypRxgG6dRdTm578JiGcI6liXZfI+xpzajk3TRQuARMbdX1shKXKD+ODsl0cErGhSkVUD6B3TIJ5XHzj48NnJVNDoLQ80HndU37Q1Szg/S36D8D4TUNNwx67+tcWQiR
+m8TCrn1Hlwz5F0G462Zqb35lOicZHt2exA4JdQDVWHErZ9+KjS63cGvPiLdpJc97YhDfTxfOTGIk3mga4dvqxcN7Ul5SBTCygfWDPG3spfXQEqz3HPc32ioHwtje4qDRlJ9HMl1PL4epUk3Q6aQ4fesKE7jaBOgFMmhjUUebbGMMznEV2+N9JuVUu9CsPZDp5GgjUbjQwssBfhalQV5MXQAi0kyth+/y1cEFurLNFVht47VMZBqEvNXsdDBdPqMw
