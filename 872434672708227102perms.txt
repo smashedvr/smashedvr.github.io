@@ -313,7 +313,7 @@ Drudley,4
 DrunkFriend,4
 Drunkwoods,4
 Dr․ Foster,4
-Dr․Cranberry,132
+Dr․Cranberry,4
 Dukeslice,4
 Dyggys,4
 Dɑnte,12
@@ -1855,4 +1855,4 @@ zlone,4
 ｚｅｌｌｉｘ,324
 ﾘひ尺ﾉ んの刀ﾑズの,4
 SIGNATURE:
-VoczkTNwUjo8XBqXJgySBPgl2qXvfxv+1I9VpkeexGC2QUZ7Q1wWwpf2fqwN2wKQp2e8XoaaCss6qkZcGUC9OPmiLGdeUIdy/humLB+xg4IpKhQA6SveV4uhTdkrCVYatwN74e1d+mD3an0eg6cor5QMdQPvckltsETR1vwdOi+Fx061LhQ/mMYbKHODYly0S8NtU5re10YE0mtD9GNgpf+7/AMwBjev08Ocy14+y4j59aFpZPHc5trCFtsiCi2f
+WoMQmJAHZ13AK0J7/RYDEXiKak6BgL37xz/24xkMnyvaG2dy6zXJP26HfElqcXBCJOXkV+PvN0czYzMPpzctgnp72TRI+F3MST+yuIROkSB5Y0/35B1Yl/DvrrPg78992L3Fd7E8xiRzuO1zpfoJnoROLSH2+vrxExWOiUzLc7HO/SrqSu9CkmhBAZCX9xdO/PiVn+gG4JkCtW4tyKTOSNEj/2z/aA+jmPmL9KW2STDlzh8nIQKj4Fl5im/T7nJB
