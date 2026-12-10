@@ -1835,7 +1835,7 @@ zlone,4
 ＋Mᴏᴏɴʟɪɢʜᴛ＋,4
 －Ａｋｉｏ,4
 Ａrtt,4
-ＢＬＵＵ,5
+ＢＬＵＵ,4
 ＢＵＮＧＬＥ,4
 Ｃｈａｉｎｅｄ༒Ｓｏｕｌｓ,4
 Ｇalaxy,4
@@ -1855,4 +1855,4 @@ zlone,4
 ｚｅｌｌｉｘ,324
 ﾘひ尺ﾉ んの刀ﾑズの,4
 SIGNATURE:
-DcPw9vKGYxwiPD9rvM6Hy24b28pNGvQvdQC/gpcL2ngoeqci6Eca4+3knPCzg1a/BetGDtXdOxWy+g9FyV7hScNRM4nqM9B/WtaV+0ltTbmLJ5HGkw6xV6vxpsytXYqG/h1p3NDjMOld43LZWp8H+vi4/iFyi13WJ3fw/FCRkhuih0TbyvXMlb9V+XthohIRX0tnGR0i9j1hlRUTPxBZAN58Jk6XBGp7+YLO9KERC/Syp1G46iW3pr4ZvJw/0dTG
+aTpRFEdmHr82m5q4AGupBJydKdbEuo9kmFx4E2MkajeYyHvweJDKfdcURgckZ/3oVDlfQNDdMnW7eAhBde7eDnHI3CTQ8nd3NX49BUJzsEe00WAo77qleiu9QiCLDM0MHlRbdu0wnRX8tkdBo7lx9Vd1FSH70kSjo0yihih82gTHa7dErv2zoW30IKUk48LEUanuHQGPcK+3vhwEr19s58XOiiLg1oq/clXKKhQeFtzfTHBbm3F1KTneL8CuCckl
