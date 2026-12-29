@@ -1016,7 +1016,7 @@ Shush_X,4
 Shylyx,8589934596
 SicParvisMagna,553648143
 Sigurd10,4
-Sikyatavo Aurum,132
+Sikyatavo Aurum,4
 SilentHaste,4
 SilentSunna,4
 SillyFrogLily,4
@@ -1873,4 +1873,4 @@ zÆ'-_MOW渦歌,5
 ｚｅｌｌｉｘ,324
 ﾘひ尺ﾉ んの刀ﾑズの,4
 SIGNATURE:
-R/g0OMJ0MBjuVOpiCZgrsKO5xjsqtaDOhlHNFvz24mtro6GXGOa/sggdDMfuoaS0kXU1FmmT7AMbQTEsn1/gYwWJI6YYybjlMXutZzzvFH9cKB4+RvBtvFqagBNV+jvRtEU0G7LDbvUz0Y6shnUsSivL1ZsfdZs0Nip47L6SISs3Se2ptCmtsc/asPHuJ/uox0OAw0KSdDxNTYw6BPbhXWroXLLYV7oOpGuRJ86EwfmADpw/5NvN7vSLdNhyu/mW
+fsYYyL5KwgMF98p+OLu3mSHlPk9ZuOQfCpSKBc/PyHFrUZ4dBP068LVvX7/sZeiS5lc5uU+M7ot7ElHvXpau4ydilIs2DKbbIGHIVDPDrQaCLiSJUvptT1tHfcnKzfpd9PPhyvnKbrPq5380WRyQwXlYl2zFM5co1u/+a6yurbq5z+thBJycUuLqJ2U3nQq7u3zWH+O37EIxOF9rbIvEevg8OLIeI0c8nF4x0N5I/a88pjrzR0RKK6G8fwb06/Gk
